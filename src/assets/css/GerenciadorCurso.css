@@ -1,0 +1,171 @@
+.gerenciador {
+  padding: 2rem;
+  color: #fff;
+  background-color: #090d38;
+  min-height: 100vh;
+  margin-bottom: 90px;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #0c1250;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background-color: #1c64f2;
+}
+
+th,
+td {
+  padding: 0.8rem;
+  text-align: left;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #0b1044;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #0d1470;
+}
+
+.acoes {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.btn-acao {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.btn-acao.editar:hover {
+  color: #4caf50;
+}
+
+.btn-acao.excluir:hover {
+  color: #f44336;
+}
+
+.adicionar-curso {
+  position: relative; 
+  z-index: 10; 
+  margin-top: 2rem;
+  display: flex;
+  justify-content: flex-end; 
+}
+
+.botao-adicionar {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background-color: #0a0f4d;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.botao-adicionar:hover {
+  background-color: #1c64f2;
+}
+
+.sem-curso {
+  color: #d3d3ff;
+  margin-top: 2rem;
+}
+
+.carregando {
+  color: #9daafc;
+  font-style: italic;
+  margin-top: 2rem;
+}
+
+main.gerenciador {
+  width: 90vw;
+  max-width: 1200px;
+  margin: 2rem auto;
+  
+  padding: 0 2rem 10rem 2rem; 
+  
+  box-sizing: border-box;
+  position: relative; 
+}
+
+
+
+td.acoes {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  width: 1%;          
+  white-space: nowrap; 
+}
+
+td.acoes {
+  display: inline-flex !important;
+}
+
+
+
+.rodape-botoes {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.btn-voltar {
+  background-color: #0b113b;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-voltar:hover {
+  background: #4ea8de;
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.botao-adicionar {
+  background-color: #0b113b; 
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.botao-adicionar:hover {
+  background-color: #151e52;
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+th {
+  background-color: #0b47d6;
+  color: white;
+}

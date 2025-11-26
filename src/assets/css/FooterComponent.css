@@ -1,0 +1,19 @@
+*{
+    margin:0;
+    padding:0;
+    left:0;
+}
+footer{
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    justify-items: center;
+    background-color: #090D38;
+    width:100%;
+    flex-direction: column;
+    bottom:0;
+    position:fixed;
+}
+a{
+    margin-top: 1%;
+}

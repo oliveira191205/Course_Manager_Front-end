@@ -1,0 +1,111 @@
+.cadastro-container {
+  padding: 2rem;
+  color: #fff;
+  background-color: #090d38;
+  min-height: 100vh;
+  width: 90vw;
+}
+
+h2 {
+  background-color: #0b1044;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 10px 10px 0 0;
+  margin-bottom: 1rem;
+}
+
+.form-cadastro {
+  display: flex;
+  justify-content: space-between;
+  background-color: #0c1250;
+  border-radius: 0 0 10px 10px;
+  padding: 2rem;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.lado-esquerdo,
+.lado-direito {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  flex: 1;
+  min-width: 280px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+input,
+select,
+textarea {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem;
+  background-color: #0b1044;
+  color: #fff;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+}
+
+.upload-box {
+  background-color: #10185a;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  color: #a1abff;
+  border: 2px dashed #3f51b5;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.upload-box:hover {
+  background-color: #162084;
+}
+
+.upload-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.botoes {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+button {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.cancelar {
+  background-color: #d32f2f;
+  color: #fff;
+}
+
+.cancelar:hover {
+  background-color: #b71c1c;
+}
+
+.salvar {
+  background-color: #388e3c;
+  color: #fff;
+}
+
+.salvar:hover {
+  background-color: #2e7d32;
+}

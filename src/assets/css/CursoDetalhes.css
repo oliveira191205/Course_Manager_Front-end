@@ -1,0 +1,139 @@
+.curso-detalhes {
+  color: white;
+  background-color: #090d38;
+  min-height: 100vh;
+  padding: 2rem;
+  width: 90vw;
+  padding-top: 100px;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #66a3ff;
+  margin-bottom: 2rem;
+}
+
+.detalhes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  background-color: #0c1250;
+  border-radius: 10px;
+  padding: 2rem;
+}
+
+.resumo,
+.conteudo {
+  flex: 1;
+  min-width: 280px;
+  background-color: #0d1a70;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+h2 {
+  color: #66a3ff;
+  border-bottom: 2px solid #66a3ff;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+button.matricular {
+  margin-top: 1rem;
+  background-color: #0a0f4d;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button.matricular.andamento {
+  background-color: #1c64f2;
+}
+
+button.matricular.concluido {
+  background-color: #28a745;
+  cursor: not-allowed;
+}
+
+button.matricular:hover:not(.concluido) {
+  opacity: 0.8;
+}
+
+.progresso {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.barra {
+  background-color: #ccc;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 60%;
+  margin: 0.5rem auto;
+}
+
+.preenchido {
+  background-color: #1c64f2;
+  height: 20px;
+  line-height: 20px;
+  color: white;
+  text-align: center;
+  border-radius: 20px;
+}
+
+.botoes-acao {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.matricular, 
+.btn-certificado {
+  flex: 1;
+  margin-top: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 45px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 25px; 
+  font-weight: bold;
+  transition: filter 0.2s;
+  border: none;
+}
+
+.btn-certificado {
+  background-color: #ffc107;
+  color: #000;
+
+}
+.btn-certificado:hover{
+  background-color: #000;
+  color: #ffc107;
+  transition-duration: 1s;
+  filter: brightness(0.9);
+}
+
+
+.progresso-container {
+  margin-top: 20px;
+  width: 100%;
+}
+.barra-fundo {
+  width: 100%;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  height: 10px;
+  margin-top: 5px;
+}
+.barra-preenchida {
+  background-color: #4caf50;
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}

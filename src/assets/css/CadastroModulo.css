@@ -1,0 +1,84 @@
+.cadastro-modulo {
+  background-color: #090d38;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90vw;
+}
+
+.form-container {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 600px;
+  max-width: 90%;
+  overflow: hidden;
+}
+
+.header {
+  background-color: #0b1044;
+  padding: 1rem;
+  text-align: center;
+}
+
+.header h2 {
+  margin: 0;
+  color: #fff;
+}
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+label {
+  color: #0b1044;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+input {
+  width: 60%;
+  padding: 0.6rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #cfd8f6;
+  text-align: center;
+  font-size: 1rem;
+  color: #0b1044;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+}
+
+.cancelar {
+  background-color: #e53935;
+}
+
+.cancelar:hover {
+  background-color: #c62828;
+}
+
+.salvar {
+  background-color: #43a047;
+}
+
+.salvar:hover {
+  background-color: #2e7d32;
+}
